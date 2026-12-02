@@ -1,0 +1,14 @@
+{
+  "name": "express-frontend",
+  "version": "1.0.0",
+  "description": "Express frontend that serves an HTML form and forwards submissions to the Flask backend as JSON",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["express", "nodejs", "docker", "flask"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
